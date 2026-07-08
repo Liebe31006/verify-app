@@ -1,0 +1,6 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #E7E9EE;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
